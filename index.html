@@ -119,9 +119,14 @@ main > section.hero.hero--banner .hero-text.hero__grid { grid-template-rows: aut
 /* films: a poster that becomes the film on a click */
 .film { position: relative; display: block; width: 100%; aspect-ratio: 9 / 16; padding: 0; border: 0; border-radius: var(--r-lg); overflow: hidden; background: var(--p-inv-bg); cursor: pointer; }
 .film img, .film video { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* the four film cards take the stills' own 4:5 shape, so a row ends on the same line as the rangoli photo above */
+#work .film { aspect-ratio: 4 / 5; }
+.work__head p { margin-top: var(--s-4); max-width: 52ch; }
+#work .section-head { margin-bottom: var(--s-7); }
+@media (max-width: 639px) { #work .section-head { margin-bottom: var(--s-5); } .work__head p { display: none; } }
 .film__play { position: absolute; left: var(--s-5); bottom: var(--s-5); width: 48px; height: 48px; border-radius: 50%; background: var(--p-bg); color: var(--p-ink); display: grid; place-items: center; }
 .film__play svg { width: 16px; height: 16px; margin-left: 2px; }
-@media (max-width: 639px) { #work .grid > * { grid-column: span 6; } #work .film { aspect-ratio: 3 / 4; } #services .frame { aspect-ratio: 9 / 16; } .rangoli__more { display: none; } .develop { aspect-ratio: 1 / 1; } }
+@media (max-width: 639px) { #work .grid > * { grid-column: span 6; } #services .frame { aspect-ratio: 9 / 16; } .rangoli__more { display: none; } .develop { aspect-ratio: 1 / 1; } }
 @media (min-width: 640px) and (max-width: 1023px) { #work .grid > * { grid-column: auto / span 6; } #work .grid > :nth-child(n+3) { display: none; } .develop { aspect-ratio: 4 / 3; } }
 </style>
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
@@ -228,7 +233,7 @@ main > section.hero.hero--banner .hero-text.hero__grid { grid-template-rows: aut
   <section class="section" id="work" aria-labelledby="work-h">
     <div class="wrap">
       <div class="section-head section-head--row">
-        <h2 id="work-h">Anniversary and jawal decoration</h2>
+        <div class="work__head"><h2 id="work-h">Anniversary and jawal decoration</h2><p>Two more functions we decorate at home and in the hall. Press play to watch a setup.</p></div>
         <a class="link" href="work.html">See all 68 films</a>
       </div>
       <div class="grid">
