@@ -55,8 +55,23 @@
 .banner, .banner img { display: block; width: 100%; height: auto; }
 .banner img { border-radius: var(--r-lg); }
 .hero--banner .hero__grid { row-gap: var(--s-6); }
+/* the client's headline is a full sentence: set smaller than a short name, so it and the buttons fit the first screen */
+main > section.hero.hero--banner h1 { font-size: calc(var(--t-h2) * 1.14); line-height: 1.08; max-width: 18ch; }
+main > section.hero.hero--banner .hero__lead { font-size: clamp(16px, 1.25vw, 18px); max-width: 58ch; }
+main > section.hero.hero--banner .hero__lead + .hero__lead { margin-top: var(--s-3); }
+/* the banner's row is the banner's own height (the kit shares rows out by space, which left a gap under it
+   on tall screens and laid it over the words on short ones); on a short laptop it narrows to fit */
+main > section.hero.hero--banner .hero-text.hero__grid { grid-template-rows: auto minmax(0, 1fr); }
+.hero--banner .banner img { width: auto; max-width: 100%; max-height: max(110px, calc(100svh - 610px)); margin-inline: auto; }
 .hero--banner .hero__media { height: clamp(220px, calc(100svh - var(--nav) - 19.5vw - 140px), 430px); }
-@media (max-width: 639px) { .hero--banner .hero__grid { row-gap: var(--s-5); } .hero--banner .hero__media { display: none; } main > section.hero.hero--banner .hero-text.hero__grid { justify-content: center; } }
+@media (max-width: 639px) {
+  .hero--banner .hero__grid { row-gap: var(--s-5); }
+  .hero--banner .btn--secondary { display: none; }
+  .hero--banner .banner img { width: 100%; max-height: none; }
+  /* the work photo takes the room left under the buttons, so the first screen ends on the work, not on blank cream */
+  .hero--banner .hero__media { display: block; flex: 1 1 0; min-height: 0; height: auto; }
+  .hero--banner .hero__media img { width: 100%; height: 100%; object-fit: cover; }
+}
 /* services as a player: the film on the left of the frame, the function's other films beside it */
 .svc-row { cursor: pointer; }
 #svc-player { scroll-margin-top: calc(var(--nav) + var(--s-4)); scroll-margin-bottom: calc(var(--bar, 0px) + var(--s-4)); }
@@ -145,15 +160,16 @@
         <img src="assets/brand/banner.jpg" width="1600" height="311" alt="Nik'sart Decoration, क्षण आपुलकीचे, Nikhil Suresh Patil, 7843090473 and 8624070785" fetchpriority="high">
       </picture>
 
-      <div class="hero__text span-5">
-        <h1 id="hero-h">Event decoration in Yelur, Sangli</h1>
-        <p class="hero__lead">Balloon arches, neon signs, stage backdrops and flower rangoli for weddings, birthdays, baby showers and naming ceremonies. Nikhil Suresh Patil sets it up at your home or hall.</p>
+      <div class="hero__text span-7">
+        <h1 id="hero-h">Make every celebration special with beautiful event decorations.</h1>
+        <p class="hero__lead">From stunning balloon arches and glowing neon signs to elegant stage backdrops and traditional flower rangoli, we create the perfect setup for weddings, birthdays, baby showers, naming ceremonies, and more.</p>
+        <p class="hero__lead">We bring your celebration to life with customised decorations at your home or event hall, from Yelur across Sangli district.</p>
         <div class="btn-row">
           <a class="btn btn--primary" href="https://wa.me/917843090473?text=Hi%20Nik%27sart%20Decoration%2C%20I%20want%20to%20book%20a%20decoration." target="_blank" rel="noopener">Book a decoration<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
           <a class="btn btn--secondary" href="#work">Watch our films</a>
         </div>
       </div>
-      <div class="hero__media span-6 start-7">
+      <div class="hero__media span-5 start-8">
         <img src="assets/work/hero-birthday-neon.jpg" alt="A birthday backdrop with a pink neon Happy Birthday sign, a balloon garland and a gold number 3" style="--ly-pos: 50% 45%" width="720" height="900" fetchpriority="high" data-source="client" data-subject="birthday decoration">
       </div>
     </div></div>
