@@ -46,7 +46,7 @@ def _encode(src: Path, dst: Path, crf: int) -> bool:
 
 
 def _poster(video: Path, dst: Path) -> bool:
-    for ss in ("1", "0"):
+    for ss in ("3", "1", "0"):
         cmd = [FFMPEG, "-y", "-loglevel", "error", "-ss", ss, "-i", str(video),
                "-frames:v", "1", "-q:v", "4", str(dst)]
         if subprocess.run(cmd, capture_output=True).returncode == 0 and dst.exists():

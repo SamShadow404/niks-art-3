@@ -1,102 +1,194 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="tonal" data-motion>
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nik'sart Decoration — क्षण आपुलकीचे | Event Decoration in Yelur, Sangli</title>
-  <meta name="description" content="Nik'sart Decoration by Nikhil Suresh Patil — wedding, birthday, baby shower, naming ceremony, haldi, mehandi, couple entry and car decoration in Yelur, Walwa, Sangli. Call 7843090473.">
-  <meta property="og:title" content="Nik'sart Decoration — क्षण आपुलकीचे">
-  <meta property="og:description" content="Event decoration in Yelur, Sangli. Wedding, birthday, baby shower, naming ceremony and more.">
-  <meta property="og:image" content="https://niksartstudio.com/assets/banner.jpg">
-  <meta property="og:url" content="https://niksartstudio.com/">
-  <link rel="canonical" href="https://niksartstudio.com/">
-  <meta name="theme-color" content="#f6a96b">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎈</text></svg>">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nik'sart Decoration: event decoration in Yelur, Sangli</title>
+<meta name="description" content="Balloon, flower and stage decoration for weddings, birthdays, baby showers and naming ceremonies around Yelur and Walwa. Book on WhatsApp with Nikhil Suresh Patil.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nik'sart Decoration: event decoration in Yelur, Sangli">
+<meta property="og:description" content="Balloon, flower and stage decoration for family functions around Yelur and Walwa.">
+<meta property="og:image" content="https://niksartstudio.com/share.jpg">
+<meta property="og:url" content="https://niksartstudio.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#fbf4ec">
+<link rel="canonical" href="https://niksartstudio.com/">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&family=Tiro+Devanagari+Marathi&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #fbf4ec; --p-surface: #f6e3d4; --p-ink: #2b1d24; --p-muted: #6e6063;
+  --p-accent: #b0207c; --p-accent-ink: #fbf4ec; --p-action: #b0207c; --p-action-ink: #fbf4ec;
+  --p-inv-bg: #2b1d24; --p-inv-surface: #372930; --p-inv-ink: #fbf4ec; --p-inv-muted: #a69b99;
+  --p-inv-accent: #fbf4ec; --p-inv-accent-ink: #2b1d24; --p-inv-action: #fbf4ec; --p-inv-action-ink: #2b1d24;
+  --font-display: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-text: "Schibsted Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.042em;
+  --ly-scale: 0.98;
+}
+[lang="mr"] { font-family: "Tiro Devanagari Marathi", var(--font-text); letter-spacing: 0; }
+.rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); }
+/* picture-develops: the section's one photograph on the split's right column */
+.develop { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(600px, var(--ly-fit, 600px)); }
+.develop > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 1023px) { .develop { height: auto; aspect-ratio: 4 / 5; margin-top: var(--s-7); } }
+/* films: a poster that becomes the film on a click */
+.film { position: relative; display: block; width: 100%; aspect-ratio: 9 / 16; padding: 0; border: 0; border-radius: var(--r-lg); overflow: hidden; background: var(--p-inv-bg); cursor: pointer; }
+.film img, .film video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.film__play { position: absolute; left: var(--s-5); bottom: var(--s-5); width: 48px; height: 48px; border-radius: 50%; background: var(--p-bg); color: var(--p-ink); display: grid; place-items: center; }
+.film__play svg { width: 16px; height: 16px; margin-left: 2px; }
+.films__title { margin-top: var(--s-4); font-size: var(--t-card); }
+@media (max-width: 639px) { #work .grid > * { grid-column: span 6; } #work .films__title { display: none; } #work .film { aspect-ratio: 3 / 4; } #services .frame { aspect-ratio: 9 / 16; } .rangoli__more { display: none; } .develop { aspect-ratio: 1 / 1; } }
+@media (min-width: 640px) and (max-width: 1023px) { #work .grid > * { grid-column: auto / span 6; } #work .grid > :nth-child(n+3) { display: none; } .develop { aspect-ratio: 4 / 3; } }
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#top"><span class="at">@</span>Nik'sart <span>Decoration</span></a>
-    <nav class="top-actions">
-      <a class="btn btn-call small" href="tel:+917843090473" aria-label="Call Nik'sart Decoration">📞 <span>Call</span></a>
-      <a class="btn btn-wa small" href="https://wa.me/917843090473?text=Hi%20Nik'sart%20Decoration%2C%20I%20want%20to%20book%20a%20decoration." target="_blank" rel="noopener" aria-label="WhatsApp Nik'sart Decoration">💬 <span>WhatsApp</span></a>
+<!-- type: service
+     deal: hero split (dealt film; re-dealt: every client film is 9:16 portrait, a 16:9 cinema frame would crop it to a sliver),
+           nav nav-centre, close close-type, footer footer-dark, rhythm surface-pairs, buttons tonal, mark stack, grounds none
+     palette: the client's own (start.mjs brand): banner magenta #b0207c on warm cream, the colours of the card and banner
+     moments: picture-develops on #rangoli (the flower rangoli photograph comes up once as it enters) -->
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>Nik'sart Decoration</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#services">Services</a></div>
+      <div class="nav__item"><a class="nav__link" href="#rangoli">Rangoli</a></div>
+      <div class="nav__item"><a class="nav__link" href="#work">Films</a></div>
+      <div class="nav__item"><a class="nav__link" href="#contact">Contact</a></div>
     </nav>
-  </header>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="https://wa.me/917843090473?text=Hi%20Nik%27sart%20Decoration%2C%20I%20want%20to%20book%20a%20decoration." target="_blank" rel="noopener">Book a decoration</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
 
-  <main id="top">
-    <section class="hero">
-      <img class="banner" src="assets/banner.jpg" width="1600" height="311" alt="Nik'sart Decoration — क्षण आपुलकीचे — Nikhil Suresh Patil">
-      <div class="hero-text">
-        <p class="tagline" lang="mr">क्षण आपुलकीचे</p>
-        <h1>Decorations that make your moments special</h1>
-        <p class="lead">Weddings, birthdays, baby showers, naming ceremonies and more — designed and set up by Nikhil Suresh Patil in Yelur, Sangli.</p>
-        <div class="cta">
-          <a class="btn btn-wa" href="https://wa.me/917843090473?text=Hi%20Nik'sart%20Decoration%2C%20I%20want%20to%20book%20a%20decoration." target="_blank" rel="noopener">💬 WhatsApp to book</a>
-          <a class="btn btn-call" href="tel:+917843090473">📞 Call 7843090473</a>
+<main id="top">
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <p class="hero__kicker" lang="mr"><span class="dot" aria-hidden="true"></span>क्षण आपुलकीचे</p>
+        <h1 id="hero-h">Event decoration in Yelur, Sangli</h1>
+        <p class="hero__lead">Balloon arches, neon signs, stage backdrops and flower rangoli for weddings, birthdays, baby showers and naming ceremonies. Nikhil Suresh Patil sets it up at your home or hall.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="https://wa.me/917843090473?text=Hi%20Nik%27sart%20Decoration%2C%20I%20want%20to%20book%20a%20decoration." target="_blank" rel="noopener">Book a decoration<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+          <a class="btn btn--secondary" href="#work">Watch our films</a>
         </div>
       </div>
-    </section>
+      <div class="hero__media span-6 start-7">
+        <img src="assets/work/hero-birthday-neon.jpg" alt="A birthday backdrop with a pink neon Happy Birthday sign, a balloon garland and a gold number 3" style="--ly-pos: 50% 45%" width="720" height="900" fetchpriority="high" data-source="client" data-subject="birthday decoration">
+      </div>
+    </div></div>
+  </section>
 
-    <section class="services" id="services">
-      <h2>Our Services</h2>
-      <p class="hint">Tap a service to see our work</p>
-      <ul class="pills">
-        <li><a class="pill" style="--c:#c8352e" data-slug="wedding-decoration">Wedding decoration</a></li>
-        <li><a class="pill" style="--c:#1f8fd6" data-slug="birthday-decoration">Birthday decoration</a></li>
-        <li><a class="pill" style="--c:#6fae22" data-slug="name-ceremony">Name ceremony decoration</a></li>
-        <li><a class="pill" style="--c:#e07b2a" data-slug="javal-decoration">Jawal decoration</a></li>
-        <li><a class="pill" style="--c:#d23b2d" data-slug="">Rukvat craft work</a></li>
-        <li><a class="pill" style="--c:#d61f78" data-slug="couple-entry">Couple entry decoration</a></li>
-        <li><a class="pill" style="--c:#138a3a" data-slug="">First night decoration</a></li>
-        <li><a class="pill" style="--c:#b52a7d" data-slug="baby-welcome">Baby welcome decoration</a></li>
-        <li><a class="pill" style="--c:#78ab22" data-slug="baby-shower">Baby shower decoration</a></li>
-        <li><a class="pill" style="--c:#2d2d33" data-slug="">Shop opening decoration</a></li>
-        <li><a class="pill" style="--c:#e0a100" data-slug="haldi-decoration">Haldi decoration</a></li>
-        <li><a class="pill" style="--c:#2e8b57" data-slug="mehandi-decoration">Mehandi decoration</a></li>
-        <li><a class="pill" style="--c:#c2185b" data-slug="anniversary">Anniversary decoration</a></li>
-        <li><a class="pill" style="--c:#3949ab" data-slug="car-decoration">Car decoration</a></li>
-      </ul>
-    </section>
-
-    <section class="gallery" id="gallery" aria-label="Our work">
-      <h2>Our Work</h2>
-      <div id="gallery-root"><p class="hint">Loading videos…</p></div>
-    </section>
-
-    <section class="contact" id="contact">
-      <h2>Book Your Decoration</h2>
-      <div class="contact-card">
-        <p class="who">Nikhil Suresh Patil</p>
-        <p class="phones">
-          <a href="tel:+917843090473">📞 7843090473</a>
-          <a href="tel:+918624070785">📞 8624070785</a>
-        </p>
-        <p class="addr">📍 Shivaji nagar, Dattachaya bungalow,<br>Yelur, Tal-Walwa, Dist-Sangli</p>
-        <div class="cta">
-          <a class="btn btn-wa" href="https://wa.me/917843090473?text=Hi%20Nik'sart%20Decoration%2C%20I%20want%20to%20book%20a%20decoration." target="_blank" rel="noopener">💬 WhatsApp</a>
-          <a class="btn btn-insta" href="https://instagram.com/niksart_decorations_" target="_blank" rel="noopener">📸 Instagram</a>
-          <a class="btn btn-map" href="https://maps.google.com/?q=Shivaji+Nagar,+Dattachaya+Bungalow,+Yelur,+Walwa,+Sangli,+Maharashtra" target="_blank" rel="noopener">🗺️ Directions</a>
+  <section class="section" id="services" style="--hm: 2" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="services-h">Decoration for seven family functions</h2><p>Pick one to see a setup we made. Anniversary, jawal, first night and shop opening decoration and rukvat craft work on request.</p></div>
+      <div class="grid grid--top fill" data-peek>
+        <ul class="rows span-5">
+          <li data-peek-to="couple" tabindex="0"><span class="rows__name">Wedding and couple entry</span><span class="rows__value">11 films</span></li>
+          <li data-peek-to="birthday" tabindex="0"><span class="rows__name">Birthday</span><span class="rows__value">12 films</span></li>
+          <li data-peek-to="shower" tabindex="0"><span class="rows__name">Baby shower, dohale jevan</span><span class="rows__value">7 films</span></li>
+          <li data-peek-to="welcome" tabindex="0"><span class="rows__name">Baby welcome</span><span class="rows__value">7 films</span></li>
+          <li data-peek-to="naming" tabindex="0"><span class="rows__name">Naming ceremony, barse</span><span class="rows__value">4 films</span></li>
+          <li data-peek-to="haldi" tabindex="0"><span class="rows__name">Haldi and mehandi</span><span class="rows__value">12 films</span></li>
+          <li data-peek-to="car" tabindex="0"><span class="rows__name">Wedding car</span><span class="rows__value">9 films</span></li>
+        </ul>
+        <div class="frame frame--photo frame--fill span-6 start-7">
+          <img class="frame__img" data-peek-for="couple" src="assets/work/svc-couple-entry.jpg" alt="A bride and groom walking in between sparkler fountains at night" width="720" height="900">
+          <img class="frame__img" data-peek-for="birthday" src="assets/work/svc-birthday.jpg" alt="A birthday corner with a blue neon sign, pastel balloons and a gold number 56" width="720" height="900" hidden>
+          <img class="frame__img" data-peek-for="shower" src="assets/work/svc-baby-shower.jpg" alt="A baby shower backdrop with a neon sign and pink and blue balloon columns" width="720" height="900" hidden>
+          <img class="frame__img" data-peek-for="welcome" src="assets/work/svc-baby-welcome.jpg" alt="A bedroom with Welcome Baby balloon letters and petals on the bed" width="720" height="900" hidden>
+          <img class="frame__img" data-peek-for="naming" src="assets/work/svc-naming.jpg" alt="A naming ceremony stage with pink drapes, flower garlands and a dressed cradle" width="720" height="900" hidden>
+          <img class="frame__img" data-peek-for="haldi" src="assets/work/svc-haldi.jpg" alt="A haldi backdrop in green and yellow with marigold strings and the word haldi in Marathi" width="720" height="900" hidden>
+          <img class="frame__img" data-peek-for="car" src="assets/work/svc-car.jpg" alt="Red roses laid across the bonnet of a white wedding car" width="720" height="900" hidden>
         </div>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
-  <footer class="footer">
-    <p>© <span id="year">2026</span> Nik'sart Decoration · <span lang="mr">क्षण आपुलकीचे</span></p>
-  </footer>
+  <section class="section ground-surface" id="rangoli" aria-labelledby="rangoli-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="rangoli-h">Flower rangoli for mehandi, haldi and couple entries</h2>
+          <p>We lay the design by hand on your floor in fresh marigold and rose petals, round the kalash or along the path to the door.</p>
+        </div>
+        <ul class="rows rangoli__more">
+          <li><span class="rows__name">Mehandi rangoli</span><a class="link" href="work.html#mehandi-decoration">Watch 10 films</a></li>
+          <li><span class="rows__name">Couple entry paths</span><a class="link" href="work.html#couple-entry">Watch 10 films</a></li>
+        </ul>
+      </div>
+      <figure class="develop span-6 start-7" data-moment="picture-develops"><img src="assets/work/rangoli.jpg" alt="A large floor rangoli of yellow, orange and red petals round two small brass idols" width="720" height="900" loading="lazy"></figure>
+    </div>
+  </section>
 
-  <a class="wa-float" href="https://wa.me/917843090473?text=Hi%20Nik'sart%20Decoration%2C%20I%20want%20to%20book%20a%20decoration." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="#fff" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.6-1.5-3.5-1.5-5.4C5.4 9.8 10.1 5.1 16 5.1s10.6 4.7 10.6 10.5S21.9 26.1 16 26.1zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1s0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5s0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.6 4.9 2.7 1.1 3.3.9 3.9.8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
-  </a>
+  <section class="section" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="section-head section-head--row">
+        <h2 id="work-h">Decoration films from real functions</h2>
+        <a class="link" href="work.html">See all 68 films</a>
+      </div>
+      <div class="grid">
+        <div class="span-3"><button class="film" type="button" data-film="media/birthday-decoration/09.mp4" aria-label="Play the birthday film"><img src="assets/work/film-birthday.jpg" alt="A birthday backdrop with a cartoon baby in a suit and a pastel balloon garland" width="720" height="900" loading="lazy"><span class="film__play" aria-hidden="true"><svg viewBox="0 0 18 18"><path d="M4.5 2.6v12.8c0 .8.9 1.3 1.6.9l10.3-6.4c.6-.4.6-1.3 0-1.7L6.1 1.7c-.7-.4-1.6.1-1.6.9Z" fill="currentColor"/></svg></span></button><p class="films__title">Birthday backdrop</p></div>
+        <div class="span-3"><button class="film" type="button" data-film="media/couple-entry/09.mp4" aria-label="Play the couple entry film"><img src="assets/work/film-couple.jpg" alt="A bride and groom at a carved wooden door with a petal rangoli at their feet" width="720" height="900" loading="lazy"><span class="film__play" aria-hidden="true"><svg viewBox="0 0 18 18"><path d="M4.5 2.6v12.8c0 .8.9 1.3 1.6.9l10.3-6.4c.6-.4.6-1.3 0-1.7L6.1 1.7c-.7-.4-1.6.1-1.6.9Z" fill="currentColor"/></svg></span></button><p class="films__title">Couple entry</p></div>
+        <div class="span-3"><button class="film" type="button" data-film="media/car-decoration/08.mp4" aria-label="Play the wedding car film"><img src="assets/work/film-car.jpg" alt="A silver car with flowers on the bonnet and pink ribbon along the roof" width="720" height="900" loading="lazy"><span class="film__play" aria-hidden="true"><svg viewBox="0 0 18 18"><path d="M4.5 2.6v12.8c0 .8.9 1.3 1.6.9l10.3-6.4c.6-.4.6-1.3 0-1.7L6.1 1.7c-.7-.4-1.6.1-1.6.9Z" fill="currentColor"/></svg></span></button><p class="films__title">Wedding car</p></div>
+        <div class="span-3"><button class="film" type="button" data-film="media/name-ceremony/02.mp4" aria-label="Play the naming ceremony film"><img src="assets/work/film-naming.jpg" alt="A hall stage with a lotus backdrop and flower arches for a naming ceremony" width="720" height="900" loading="lazy"><span class="film__play" aria-hidden="true"><svg viewBox="0 0 18 18"><path d="M4.5 2.6v12.8c0 .8.9 1.3 1.6.9l10.3-6.4c.6-.4.6-1.3 0-1.7L6.1 1.7c-.7-.4-1.6.1-1.6.9Z" fill="currentColor"/></svg></span></button><p class="films__title">Naming ceremony stage</p></div>
+      </div>
+    </div>
+  </section>
+</main>
 
-  <dialog id="player" aria-label="Video player">
-    <button class="close" type="button" aria-label="Close video">✕</button>
-    <video controls playsinline preload="none"></video>
-  </dialog>
+<footer class="footer closing footer--dark ground-inverse g2m" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Book a decoration for your function</h2>
+        <p>Send the date, the venue and the function on WhatsApp, or call 7843090473 or 8624070785.</p>
+      </div>
+      <a class="btn btn--primary btn--xl" href="https://wa.me/917843090473?text=Hi%20Nik%27sart%20Decoration%2C%20I%20want%20to%20book%20a%20decoration." target="_blank" rel="noopener">Book a decoration<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>Nik'sart Decoration</a>
+          <p class="footer__lede">Shivaji Nagar, Yelur, Walwa taluka, Sangli. We decorate homes, halls and lawns across Sangli district.</p>
+        </div>
+        <div class="span-2 start-7 footer__col"><h3>Services</h3><ul><li><a href="#services">Functions</a></li><li><a href="#rangoli">Rangoli</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Films</h3><ul><li><a href="#work">Our setups</a></li><li><a href="work.html">All 68 films</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Contact</h3><ul><li><a href="tel:+917843090473">Call 7843090473</a></li><li><a href="tel:+918624070785">Call 8624070785</a></li><li><a href="https://instagram.com/niksart_decorations_" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=Shivaji+Nagar+Yelur+Walwa+Sangli" target="_blank" rel="noopener">Get directions</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Nik'sart Decoration, Nikhil Suresh Patil</span>
+      </div>
+    </div>
+  </div>
+</footer>
 
-  <script src="app.js" defer></script>
+<nav class="actionbar" aria-label="Quick actions">
+  <a class="btn btn--primary" href="https://wa.me/917843090473?text=Hi%20Nik%27sart%20Decoration%2C%20I%20want%20to%20book%20a%20decoration." target="_blank" rel="noopener">Book a decoration</a>
+</nav>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script src="films.js" defer></script>
 </body>
 </html>

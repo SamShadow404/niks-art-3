@@ -15,11 +15,13 @@ const html = html0();
 for (const s of [
   "tel:+917843090473", "tel:+918624070785", "wa.me/917843090473",
   "instagram.com/niksart_decorations_", "क्षण आपुलकीचे",
-  "Shivaji nagar, Dattachaya bungalow",
-  "Wedding", "Birthday", "Name ceremony", "Jawal", "Rukvat craft work", "Couple entry",
-  "First night", "Baby welcome", "Baby shower", "Shop opening",
-]) check(html.includes(s), `index.html missing: ${s}`);
-for (const f of ["styles.css", "app.js", "assets/banner.jpg"]) check(existsSync(join(root, f)), `missing ${f}`);
+  "Shivaji Nagar, Yelur",
+  "Wedding", "Birthday", "Naming ceremony", "jawal", "rukvat craft work", "Couple entry",
+  "first night", "Baby welcome", "Baby shower", "shop opening", "Haldi", "Mehandi", "Wedding car",
+]) check(html.toLowerCase().includes(s.toLowerCase()), `index.html missing: ${s}`);
+for (const f of ["work.html", "films.js", "favicon.svg", "share.jpg", "assets/system.css", "assets/system.js",
+  "assets/layout/layout.js", "assets/moments/picture-develops/moment.js"]) check(existsSync(join(root, f)), `missing ${f}`);
+for (const m of html.matchAll(/(?:src|data-film)="((?:assets|media)\/[^"]+)"/g)) check(existsSync(join(root, m[1])), `index.html points at a missing file: ${m[1]}`);
 
 let gallery = [];
 try { gallery = JSON.parse(read("gallery.json")); } catch { fails.push("gallery.json unreadable"); }
@@ -27,10 +29,13 @@ check(gallery.length > 0, "gallery.json empty");
 for (const cat of gallery) for (const v of cat.videos)
   for (const f of [v.src, v.poster]) check(existsSync(join(root, f)), `gallery file missing: ${f}`);
 
+const work = read("work.html");
+check((work.match(/class="film"/g) || []).length === gallery.reduce((n, c) => n + c.videos.length, 0), "work.html must list every film in gallery.json");
+
 let total = 0;
 const walk = (d) => {
   for (const e of readdirSync(d, { withFileTypes: true })) {
-    if ([".git", ".superpowers", "build", "node_modules"].includes(e.name)) continue;
+    if ([".git", ".superpowers", ".taste-skill", "shots", "build", "node_modules"].includes(e.name)) continue;
     const p = join(d, e.name);
     if (e.isDirectory()) walk(p);
     else { const s = statSync(p).size; total += s; check(s < 100 * 1024 * 1024, `file > 100MB: ${p}`); }
