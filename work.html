@@ -56,7 +56,7 @@
 .banner img { border-radius: var(--r-lg); }
 .hero--banner .hero__grid { row-gap: var(--s-6); }
 /* the client's headline is a full sentence: set smaller than a short name, so it and the buttons fit the first screen */
-main > section.hero.hero--banner h1 { font-size: clamp(32px, 3.3vw, 50px); line-height: 1.08; max-width: 18ch; }
+main > section.hero.hero--banner h1 { font-size: calc(var(--t-h2) * 1.14); line-height: 1.08; max-width: 18ch; }
 main > section.hero.hero--banner .hero__lead { font-size: clamp(16px, 1.25vw, 18px); max-width: 58ch; }
 main > section.hero.hero--banner .hero__lead + .hero__lead { margin-top: var(--s-3); }
 /* the banner's row is the banner's own height (the kit shares rows out by space, which left a gap under it
@@ -66,6 +66,7 @@ main > section.hero.hero--banner .hero-text.hero__grid { grid-template-rows: aut
 .hero--banner .hero__media { height: clamp(220px, calc(100svh - var(--nav) - 19.5vw - 140px), 430px); }
 @media (max-width: 639px) {
   .hero--banner .hero__grid { row-gap: var(--s-5); }
+  .hero--banner .btn--secondary { display: none; }
   .hero--banner .banner img { width: 100%; max-height: none; }
   /* the work photo takes the room left under the buttons, so the first screen ends on the work, not on blank cream */
   .hero--banner .hero__media { display: block; flex: 1 1 0; min-height: 0; height: auto; }
@@ -80,26 +81,37 @@ main > section.hero.hero--banner .hero-text.hero__grid { grid-template-rows: aut
 .svc-stage, .svc-thumbs { min-height: 0; }
 .svc-stage .film { aspect-ratio: auto; height: 460px; }
 .svc-thumbs { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, minmax(0, 1fr)); gap: var(--s-3); }
-.svc-thumb, .svc-all { position: relative; display: block; padding: 0; border: 0; border-radius: var(--r-md); overflow: hidden; background: var(--p-inv-bg); cursor: pointer; }
+.svc-thumb { position: relative; display: block; padding: 0; border: 0; border-radius: var(--r-md); overflow: hidden; background: var(--p-inv-bg); cursor: pointer; }
 .svc-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 .svc-thumb:first-child { grid-row: span 2; }
-.svc-all { grid-column: 1 / -1; }
 .svc-thumb:first-child .film__play { width: 48px; height: 48px; }
 .svc-thumb:not(:first-child) .film__play { width: 36px; height: 36px; left: var(--s-3); bottom: var(--s-3); }
 .svc-thumb:not(:first-child) .film__play svg { width: 12px; height: 12px; }
-.svc-all { display: grid; place-items: center; background: var(--p-surface); color: var(--ink); font-weight: 500; text-align: center; padding: var(--s-3); }
-.svc-all:hover { color: var(--action); }
+.svc-ask { grid-column: 1 / -1; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: var(--s-4); }
+.svc-ask .btn { max-width: 100%; }
+@media (max-width: 1023px) { .svc-ask { flex-direction: row; align-items: center; justify-content: space-between; flex-wrap: wrap; padding-top: var(--s-2); } }
+@media (max-width: 639px) { .svc-ask .btn { width: 100%; } }
+#rangoli .rangoli__text { display: flex; flex-direction: column; align-self: stretch; }
+#rangoli .rangoli__more { margin-top: auto; }
+.rangoli__ask { align-self: flex-start; margin-top: var(--s-6); }
+.close__grid .btn--xl { width: 100%; margin-top: var(--s-5); }
+@media (max-width: 1023px) { #rangoli .rangoli__text { display: block; } }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-5); }
+.steps li { display: grid; grid-template-columns: 44px 1fr; gap: var(--s-4); align-items: start; padding-bottom: var(--s-5); border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent); }
+.steps li:last-child { border-bottom: 0; padding-bottom: 0; }
+.steps__n { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid color-mix(in srgb, currentColor 35%, transparent); font-weight: 500; }
+.steps p { margin: 0; padding-top: 10px; font-size: clamp(17px, 1.3vw, 20px); }
+@media (max-width: 1023px) { .steps { margin-top: var(--s-6); } }
 .rows > li.svc-slot { display: block; padding: var(--s-4) 0 var(--s-5); border-bottom: 1px solid var(--line); }
 @media (max-width: 1023px) {
   .svc-player { grid-template-columns: 1fr; grid-template-rows: auto; height: auto; gap: var(--s-3); }
-  .svc-stage .film { height: auto; width: 100%; aspect-ratio: 9 / 16; }
+  .svc-stage .film { height: auto; width: 100%; aspect-ratio: 4 / 5; }
   .svc-thumbs { grid-template-columns: repeat(3, 1fr); grid-template-rows: auto; }
   .svc-thumb { aspect-ratio: 3 / 4; }
   .svc-thumb:first-child { grid-row: auto; }
   .svc-thumb:first-child .film__play { width: 36px; height: 36px; }
-  .svc-all { min-height: 48px; }
 }
-@media (min-width: 640px) and (max-width: 1023px) { #services { --h: 2; } .svc-stage .film { aspect-ratio: 4 / 3; } .svc-thumbs { grid-template-columns: repeat(4, 1fr); } .svc-all { grid-column: auto; aspect-ratio: 3 / 4; } }
+@media (min-width: 640px) and (max-width: 1023px) { #services { --h: 2; } .svc-stage .film { aspect-ratio: 4 / 3; } .svc-thumbs { grid-template-columns: repeat(3, 1fr); } }
 /* picture-develops: the section's one photograph on the split's right column */
 .develop { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(600px, var(--ly-fit, 600px)); }
 .develop > img { display: block; width: 100%; height: 100%; object-fit: cover; }
@@ -109,8 +121,7 @@ main > section.hero.hero--banner .hero-text.hero__grid { grid-template-rows: aut
 .film img, .film video { width: 100%; height: 100%; object-fit: cover; display: block; }
 .film__play { position: absolute; left: var(--s-5); bottom: var(--s-5); width: 48px; height: 48px; border-radius: 50%; background: var(--p-bg); color: var(--p-ink); display: grid; place-items: center; }
 .film__play svg { width: 16px; height: 16px; margin-left: 2px; }
-.films__title { margin-top: var(--s-4); font-size: var(--t-card); }
-@media (max-width: 639px) { #work .grid > * { grid-column: span 6; } #work .films__title { display: none; } #work .film { aspect-ratio: 3 / 4; } #services .frame { aspect-ratio: 9 / 16; } .rangoli__more { display: none; } .develop { aspect-ratio: 1 / 1; } }
+@media (max-width: 639px) { #work .grid > * { grid-column: span 6; } #work .film { aspect-ratio: 3 / 4; } #services .frame { aspect-ratio: 9 / 16; } .rangoli__more { display: none; } .develop { aspect-ratio: 1 / 1; } }
 @media (min-width: 640px) and (max-width: 1023px) { #work .grid > * { grid-column: auto / span 6; } #work .grid > :nth-child(n+3) { display: none; } .develop { aspect-ratio: 4 / 3; } }
 .library { height: auto !important; min-height: 0; padding-top: calc(var(--nav) + var(--s-8)); padding-bottom: var(--s-8); }
 .library + .library { padding-top: var(--s-8); }
@@ -201,11 +212,20 @@ main > section.hero.hero--banner .hero-text.hero__grid { grid-template-rows: aut
 <footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
   <div class="wrap">
     <div class="closing__cta close--type">
-      <div class="section-head">
-        <h2 id="close-h">Book a decoration for your function</h2>
-        <p>Send the date, the venue and the function on WhatsApp, or call 7843090473 or 8624070785.</p>
+      <div class="grid grid--top close__grid">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="close-h">Book a decoration for your function</h2>
+          <p>Or call 7843090473 or 8624070785.</p>
+        </div>
+        <a class="btn btn--primary btn--xl" href="https://wa.me/917843090473?text=Hi%20Nik%27sart%20Decoration%2C%20I%20want%20to%20book%20a%20decoration." target="_blank" rel="noopener">Book a decoration<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
       </div>
-      <a class="btn btn--primary btn--xl" href="https://wa.me/917843090473?text=Hi%20Nik%27sart%20Decoration%2C%20I%20want%20to%20book%20a%20decoration." target="_blank" rel="noopener">Book a decoration<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      <ol class="steps span-6 start-7" aria-label="How booking works">
+        <li><span class="steps__n" aria-hidden="true">1</span><p>Send hi on WhatsApp with the decoration you want.</p></li>
+        <li><span class="steps__n" aria-hidden="true">2</span><p>Tell us the date, the venue and the function.</p></li>
+        <li><span class="steps__n" aria-hidden="true">3</span><p>We set it up at your home or event hall.</p></li>
+      </ol>
+      </div>
     </div>
     <div class="closing__links">
       <div class="grid">

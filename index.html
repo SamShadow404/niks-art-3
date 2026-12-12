@@ -81,26 +81,37 @@ main > section.hero.hero--banner .hero-text.hero__grid { grid-template-rows: aut
 .svc-stage, .svc-thumbs { min-height: 0; }
 .svc-stage .film { aspect-ratio: auto; height: 460px; }
 .svc-thumbs { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, minmax(0, 1fr)); gap: var(--s-3); }
-.svc-thumb, .svc-all { position: relative; display: block; padding: 0; border: 0; border-radius: var(--r-md); overflow: hidden; background: var(--p-inv-bg); cursor: pointer; }
+.svc-thumb { position: relative; display: block; padding: 0; border: 0; border-radius: var(--r-md); overflow: hidden; background: var(--p-inv-bg); cursor: pointer; }
 .svc-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 .svc-thumb:first-child { grid-row: span 2; }
-.svc-all { grid-column: 1 / -1; }
 .svc-thumb:first-child .film__play { width: 48px; height: 48px; }
 .svc-thumb:not(:first-child) .film__play { width: 36px; height: 36px; left: var(--s-3); bottom: var(--s-3); }
 .svc-thumb:not(:first-child) .film__play svg { width: 12px; height: 12px; }
-.svc-all { display: grid; place-items: center; background: var(--p-surface); color: var(--ink); font-weight: 500; text-align: center; padding: var(--s-3); }
-.svc-all:hover { color: var(--action); }
+.svc-ask { grid-column: 1 / -1; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: var(--s-4); }
+.svc-ask .btn { max-width: 100%; }
+@media (max-width: 1023px) { .svc-ask { flex-direction: row; align-items: center; justify-content: space-between; flex-wrap: wrap; padding-top: var(--s-2); } }
+@media (max-width: 639px) { .svc-ask .btn { width: 100%; } }
+#rangoli .rangoli__text { display: flex; flex-direction: column; align-self: stretch; }
+#rangoli .rangoli__more { margin-top: auto; }
+.rangoli__ask { align-self: flex-start; margin-top: var(--s-6); }
+.close__grid .btn--xl { width: 100%; margin-top: var(--s-5); }
+@media (max-width: 1023px) { #rangoli .rangoli__text { display: block; } }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-5); }
+.steps li { display: grid; grid-template-columns: 44px 1fr; gap: var(--s-4); align-items: start; padding-bottom: var(--s-5); border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent); }
+.steps li:last-child { border-bottom: 0; padding-bottom: 0; }
+.steps__n { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid color-mix(in srgb, currentColor 35%, transparent); font-weight: 500; }
+.steps p { margin: 0; padding-top: 10px; font-size: clamp(17px, 1.3vw, 20px); }
+@media (max-width: 1023px) { .steps { margin-top: var(--s-6); } }
 .rows > li.svc-slot { display: block; padding: var(--s-4) 0 var(--s-5); border-bottom: 1px solid var(--line); }
 @media (max-width: 1023px) {
   .svc-player { grid-template-columns: 1fr; grid-template-rows: auto; height: auto; gap: var(--s-3); }
-  .svc-stage .film { height: auto; width: 100%; aspect-ratio: 9 / 16; }
+  .svc-stage .film { height: auto; width: 100%; aspect-ratio: 4 / 5; }
   .svc-thumbs { grid-template-columns: repeat(3, 1fr); grid-template-rows: auto; }
   .svc-thumb { aspect-ratio: 3 / 4; }
   .svc-thumb:first-child { grid-row: auto; }
   .svc-thumb:first-child .film__play { width: 36px; height: 36px; }
-  .svc-all { min-height: 48px; }
 }
-@media (min-width: 640px) and (max-width: 1023px) { #services { --h: 2; } .svc-stage .film { aspect-ratio: 4 / 3; } .svc-thumbs { grid-template-columns: repeat(4, 1fr); } .svc-all { grid-column: auto; aspect-ratio: 3 / 4; } }
+@media (min-width: 640px) and (max-width: 1023px) { #services { --h: 2; } .svc-stage .film { aspect-ratio: 4 / 3; } .svc-thumbs { grid-template-columns: repeat(3, 1fr); } }
 /* picture-develops: the section's one photograph on the split's right column */
 .develop { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(600px, var(--ly-fit, 600px)); }
 .develop > img { display: block; width: 100%; height: 100%; object-fit: cover; }
@@ -110,8 +121,7 @@ main > section.hero.hero--banner .hero-text.hero__grid { grid-template-rows: aut
 .film img, .film video { width: 100%; height: 100%; object-fit: cover; display: block; }
 .film__play { position: absolute; left: var(--s-5); bottom: var(--s-5); width: 48px; height: 48px; border-radius: 50%; background: var(--p-bg); color: var(--p-ink); display: grid; place-items: center; }
 .film__play svg { width: 16px; height: 16px; margin-left: 2px; }
-.films__title { margin-top: var(--s-4); font-size: var(--t-card); }
-@media (max-width: 639px) { #work .grid > * { grid-column: span 6; } #work .films__title { display: none; } #work .film { aspect-ratio: 3 / 4; } #services .frame { aspect-ratio: 9 / 16; } .rangoli__more { display: none; } .develop { aspect-ratio: 1 / 1; } }
+@media (max-width: 639px) { #work .grid > * { grid-column: span 6; } #work .film { aspect-ratio: 3 / 4; } #services .frame { aspect-ratio: 9 / 16; } .rangoli__more { display: none; } .develop { aspect-ratio: 1 / 1; } }
 @media (min-width: 640px) and (max-width: 1023px) { #work .grid > * { grid-column: auto / span 6; } #work .grid > :nth-child(n+3) { display: none; } .develop { aspect-ratio: 4 / 3; } }
 </style>
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
@@ -180,13 +190,13 @@ main > section.hero.hero--banner .hero-text.hero__grid { grid-template-rows: aut
       <div class="section-head"><h2 id="services-h">Decoration for seven family functions</h2><p>Pick one and press play to watch a setup we made. Anniversary, jawal, first night and shop opening decoration and rukvat craft work on request.</p></div>
       <div class="grid grid--top">
         <ul class="rows svc-list span-5">
-          <li class="svc-row" data-svc="couple" data-lead="media/couple-entry/03.mp4" data-cats="couple-entry,wedding-decoration" data-poster="assets/work/svc-couple-entry.jpg" data-alt="A bride and groom walking in between sparkler fountains at night" tabindex="0" role="button" aria-controls="svc-player"><span class="rows__name">Wedding and couple entry</span><span class="rows__value">11 films</span></li>
-          <li class="svc-row" data-svc="birthday" data-lead="media/birthday-decoration/02.mp4" data-cats="birthday-decoration" data-poster="assets/work/svc-birthday.jpg" data-alt="A birthday corner with a blue neon sign, pastel balloons and a gold number 56" tabindex="0" role="button" aria-controls="svc-player"><span class="rows__name">Birthday</span><span class="rows__value">12 films</span></li>
-          <li class="svc-row" data-svc="shower" data-lead="media/baby-shower/03.mp4" data-cats="baby-shower" data-poster="assets/work/svc-baby-shower.jpg" data-alt="A baby shower backdrop with a neon sign and pink and blue balloon columns" tabindex="0" role="button" aria-controls="svc-player"><span class="rows__name">Baby shower, dohale jevan</span><span class="rows__value">7 films</span></li>
-          <li class="svc-row" data-svc="welcome" data-lead="media/baby-welcome/04.mp4" data-cats="baby-welcome" data-poster="assets/work/svc-baby-welcome.jpg" data-alt="A bedroom with Welcome Baby balloon letters and petals on the bed" tabindex="0" role="button" aria-controls="svc-player"><span class="rows__name">Baby welcome</span><span class="rows__value">7 films</span></li>
-          <li class="svc-row" data-svc="naming" data-lead="media/name-ceremony/03.mp4" data-cats="name-ceremony" data-poster="assets/work/svc-naming.jpg" data-alt="A naming ceremony stage with pink drapes, flower garlands and a dressed cradle" tabindex="0" role="button" aria-controls="svc-player"><span class="rows__name">Naming ceremony, barse</span><span class="rows__value">4 films</span></li>
-          <li class="svc-row" data-svc="haldi" data-lead="media/haldi-decoration/01.mp4" data-cats="haldi-decoration,mehandi-decoration" data-poster="assets/work/svc-haldi.jpg" data-alt="A haldi backdrop in green and yellow with marigold strings" tabindex="0" role="button" aria-controls="svc-player"><span class="rows__name">Haldi and mehandi</span><span class="rows__value">12 films</span></li>
-          <li class="svc-row" data-svc="car" data-lead="media/car-decoration/06.mp4" data-cats="car-decoration" data-poster="assets/work/svc-car.jpg" data-alt="Red roses laid across the bonnet of a white wedding car" tabindex="0" role="button" aria-controls="svc-player"><span class="rows__name">Wedding car</span><span class="rows__value">9 films</span></li>
+          <li class="svc-row" data-svc="couple" data-thumbs="media/couple-entry/09.mp4,media/wedding-decoration/01.mp4,media/couple-entry/07.mp4" data-ask="wedding and couple entry" data-lead="media/couple-entry/03.mp4" data-cats="couple-entry,wedding-decoration" data-poster="assets/work/svc-couple-entry.jpg" data-alt="A bride and groom walking in between sparkler fountains at night" tabindex="0" role="button" aria-controls="svc-player"><span class="rows__name">Wedding and couple entry</span><span class="rows__value">11 films</span></li>
+          <li class="svc-row" data-svc="birthday" data-ask="birthday" data-lead="media/birthday-decoration/02.mp4" data-cats="birthday-decoration" data-poster="assets/work/svc-birthday.jpg" data-alt="A birthday corner with a blue neon sign, pastel balloons and a gold number 56" tabindex="0" role="button" aria-controls="svc-player"><span class="rows__name">Birthday</span><span class="rows__value">12 films</span></li>
+          <li class="svc-row" data-svc="shower" data-ask="baby shower" data-lead="media/baby-shower/03.mp4" data-cats="baby-shower" data-poster="assets/work/svc-baby-shower.jpg" data-alt="A baby shower backdrop with a neon sign and pink and blue balloon columns" tabindex="0" role="button" aria-controls="svc-player"><span class="rows__name">Baby shower, dohale jevan</span><span class="rows__value">7 films</span></li>
+          <li class="svc-row" data-svc="welcome" data-ask="baby welcome" data-lead="media/baby-welcome/04.mp4" data-cats="baby-welcome" data-poster="assets/work/svc-baby-welcome.jpg" data-alt="A bedroom with Welcome Baby balloon letters and petals on the bed" tabindex="0" role="button" aria-controls="svc-player"><span class="rows__name">Baby welcome</span><span class="rows__value">7 films</span></li>
+          <li class="svc-row" data-svc="naming" data-ask="naming ceremony" data-lead="media/name-ceremony/03.mp4" data-cats="name-ceremony" data-poster="assets/work/svc-naming.jpg" data-alt="A naming ceremony stage with pink drapes, flower garlands and a dressed cradle" tabindex="0" role="button" aria-controls="svc-player"><span class="rows__name">Naming ceremony, barse</span><span class="rows__value">4 films</span></li>
+          <li class="svc-row" data-svc="haldi" data-ask="haldi and mehandi" data-lead="media/haldi-decoration/01.mp4" data-cats="haldi-decoration,mehandi-decoration" data-poster="assets/work/svc-haldi.jpg" data-alt="A haldi backdrop in green and yellow with marigold strings" tabindex="0" role="button" aria-controls="svc-player"><span class="rows__name">Haldi and mehandi</span><span class="rows__value">12 films</span></li>
+          <li class="svc-row" data-svc="car" data-ask="wedding car" data-lead="media/car-decoration/06.mp4" data-cats="car-decoration" data-poster="assets/work/svc-car.jpg" data-alt="Red roses laid across the bonnet of a white wedding car" tabindex="0" role="button" aria-controls="svc-player"><span class="rows__name">Wedding car</span><span class="rows__value">9 films</span></li>
         </ul>
         <div class="svc-player span-6 start-7" id="svc-player" aria-live="polite">
           <div class="svc-stage">
@@ -200,7 +210,7 @@ main > section.hero.hero--banner .hero-text.hero__grid { grid-template-rows: aut
 
   <section class="section ground-surface" id="rangoli" aria-labelledby="rangoli-h">
     <div class="wrap grid grid--top">
-      <div class="span-5">
+      <div class="span-5 rangoli__text">
         <div class="section-head">
           <h2 id="rangoli-h">Flower rangoli for mehandi, haldi and couple entries</h2>
           <p>We lay the design by hand on your floor in fresh marigold and rose petals, round the kalash or along the path to the door.</p>
@@ -209,6 +219,7 @@ main > section.hero.hero--banner .hero-text.hero__grid { grid-template-rows: aut
           <li><span class="rows__name">Mehandi rangoli</span><a class="link" href="work.html#mehandi-decoration">Watch 10 films</a></li>
           <li><span class="rows__name">Couple entry paths</span><a class="link" href="work.html#couple-entry">Watch 10 films</a></li>
         </ul>
+        <a class="link rangoli__ask" href="https://wa.me/917843090473?text=Hi%20Nik%27sart%20Decoration%2C%20I%20want%20flower%20rangoli%20decoration." target="_blank" rel="noopener">Ask about a rangoli</a>
       </div>
       <figure class="develop span-6 start-7" data-moment="picture-develops"><img src="assets/work/rangoli.jpg" alt="A large floor rangoli of yellow, orange and red petals round two small brass idols" width="720" height="900" loading="lazy"></figure>
     </div>
@@ -217,14 +228,14 @@ main > section.hero.hero--banner .hero-text.hero__grid { grid-template-rows: aut
   <section class="section" id="work" aria-labelledby="work-h">
     <div class="wrap">
       <div class="section-head section-head--row">
-        <h2 id="work-h">Decoration films from real functions</h2>
+        <h2 id="work-h">Anniversary and jawal decoration</h2>
         <a class="link" href="work.html">See all 68 films</a>
       </div>
       <div class="grid">
-        <div class="span-3"><button class="film" type="button" data-film="media/birthday-decoration/09.mp4" aria-label="Play the birthday film"><img src="assets/work/film-birthday.jpg" alt="A birthday backdrop with a cartoon baby in a suit and a pastel balloon garland" width="720" height="900" loading="lazy"><span class="film__play" aria-hidden="true"><svg viewBox="0 0 18 18"><path d="M4.5 2.6v12.8c0 .8.9 1.3 1.6.9l10.3-6.4c.6-.4.6-1.3 0-1.7L6.1 1.7c-.7-.4-1.6.1-1.6.9Z" fill="currentColor"/></svg></span></button><p class="films__title">Birthday backdrop</p></div>
-        <div class="span-3"><button class="film" type="button" data-film="media/couple-entry/09.mp4" aria-label="Play the couple entry film"><img src="assets/work/film-couple.jpg" alt="A bride and groom at a carved wooden door with a petal rangoli at their feet" width="720" height="900" loading="lazy"><span class="film__play" aria-hidden="true"><svg viewBox="0 0 18 18"><path d="M4.5 2.6v12.8c0 .8.9 1.3 1.6.9l10.3-6.4c.6-.4.6-1.3 0-1.7L6.1 1.7c-.7-.4-1.6.1-1.6.9Z" fill="currentColor"/></svg></span></button><p class="films__title">Couple entry</p></div>
-        <div class="span-3"><button class="film" type="button" data-film="media/car-decoration/08.mp4" aria-label="Play the wedding car film"><img src="assets/work/film-car.jpg" alt="A silver car with flowers on the bonnet and pink ribbon along the roof" width="720" height="900" loading="lazy"><span class="film__play" aria-hidden="true"><svg viewBox="0 0 18 18"><path d="M4.5 2.6v12.8c0 .8.9 1.3 1.6.9l10.3-6.4c.6-.4.6-1.3 0-1.7L6.1 1.7c-.7-.4-1.6.1-1.6.9Z" fill="currentColor"/></svg></span></button><p class="films__title">Wedding car</p></div>
-        <div class="span-3"><button class="film" type="button" data-film="media/name-ceremony/02.mp4" aria-label="Play the naming ceremony film"><img src="assets/work/film-naming.jpg" alt="A hall stage with a lotus backdrop and flower arches for a naming ceremony" width="720" height="900" loading="lazy"><span class="film__play" aria-hidden="true"><svg viewBox="0 0 18 18"><path d="M4.5 2.6v12.8c0 .8.9 1.3 1.6.9l10.3-6.4c.6-.4.6-1.3 0-1.7L6.1 1.7c-.7-.4-1.6.1-1.6.9Z" fill="currentColor"/></svg></span></button><p class="films__title">Naming ceremony stage</p></div>
+        <div class="span-3"><button class="film" type="button" data-film="media/anniversary/01.mp4" aria-label="Play an anniversary film"><img src="assets/work/film-anniversary.jpg" alt="An anniversary corner with a pink drape, a neon sign and flowers" width="480" height="600" loading="lazy"><span class="film__play" aria-hidden="true"><svg viewBox="0 0 18 18"><path d="M4.5 2.6v12.8c0 .8.9 1.3 1.6.9l10.3-6.4c.6-.4.6-1.3 0-1.7L6.1 1.7c-.7-.4-1.6.1-1.6.9Z" fill="currentColor"/></svg></span></button></div>
+        <div class="span-3"><button class="film" type="button" data-film="media/anniversary/03.mp4" aria-label="Play a lawn anniversary film"><img src="assets/work/film-anniversary-lawn.jpg" alt="A lit anniversary stage at the end of a lawn with rows of chairs" width="480" height="600" loading="lazy"><span class="film__play" aria-hidden="true"><svg viewBox="0 0 18 18"><path d="M4.5 2.6v12.8c0 .8.9 1.3 1.6.9l10.3-6.4c.6-.4.6-1.3 0-1.7L6.1 1.7c-.7-.4-1.6.1-1.6.9Z" fill="currentColor"/></svg></span></button></div>
+        <div class="span-3"><button class="film" type="button" data-film="media/javal-decoration/02.mp4" aria-label="Play a jawal film"><img src="assets/work/film-jawal.jpg" alt="A jawal backdrop of green leaves, blue balloons and a name in Marathi" width="480" height="600" loading="lazy"><span class="film__play" aria-hidden="true"><svg viewBox="0 0 18 18"><path d="M4.5 2.6v12.8c0 .8.9 1.3 1.6.9l10.3-6.4c.6-.4.6-1.3 0-1.7L6.1 1.7c-.7-.4-1.6.1-1.6.9Z" fill="currentColor"/></svg></span></button></div>
+        <div class="span-3"><button class="film" type="button" data-film="media/javal-decoration/03.mp4" aria-label="Play a jawal photo film"><img src="assets/work/film-jawal-photo.jpg" alt="A child's photo board framed by pink and black balloons for a jawal" width="480" height="600" loading="lazy"><span class="film__play" aria-hidden="true"><svg viewBox="0 0 18 18"><path d="M4.5 2.6v12.8c0 .8.9 1.3 1.6.9l10.3-6.4c.6-.4.6-1.3 0-1.7L6.1 1.7c-.7-.4-1.6.1-1.6.9Z" fill="currentColor"/></svg></span></button></div>
       </div>
     </div>
   </section>
@@ -233,11 +244,20 @@ main > section.hero.hero--banner .hero-text.hero__grid { grid-template-rows: aut
 <footer class="footer closing footer--dark ground-inverse g2m" id="contact" aria-labelledby="close-h">
   <div class="wrap">
     <div class="closing__cta close--type">
-      <div class="section-head">
-        <h2 id="close-h">Book a decoration for your function</h2>
-        <p>Send the date, the venue and the function on WhatsApp, or call 7843090473 or 8624070785.</p>
+      <div class="grid grid--top close__grid">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="close-h">Book a decoration for your function</h2>
+          <p>Or call 7843090473 or 8624070785.</p>
+        </div>
+        <a class="btn btn--primary btn--xl" href="https://wa.me/917843090473?text=Hi%20Nik%27sart%20Decoration%2C%20I%20want%20to%20book%20a%20decoration." target="_blank" rel="noopener">Book a decoration<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
       </div>
-      <a class="btn btn--primary btn--xl" href="https://wa.me/917843090473?text=Hi%20Nik%27sart%20Decoration%2C%20I%20want%20to%20book%20a%20decoration." target="_blank" rel="noopener">Book a decoration<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      <ol class="steps span-6 start-7" aria-label="How booking works">
+        <li><span class="steps__n" aria-hidden="true">1</span><p>Send hi on WhatsApp with the decoration you want.</p></li>
+        <li><span class="steps__n" aria-hidden="true">2</span><p>Tell us the date, the venue and the function.</p></li>
+        <li><span class="steps__n" aria-hidden="true">3</span><p>We set it up at your home or event hall.</p></li>
+      </ol>
+      </div>
     </div>
     <div class="closing__links">
       <div class="grid">

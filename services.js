@@ -50,7 +50,10 @@
     stageFilm(films[0], row.dataset.poster, row.dataset.alt, label, false);
 
     thumbs.replaceChildren();
-    films.slice(1, 4).forEach((f, i) => {
+    // a row may name its own thumbnails (data-thumbs) when its first films look alike
+    const named = (row.dataset.thumbs || "").split(",").filter(Boolean)
+      .map((src) => gallery.flatMap((c) => c.videos).find((f) => f.src === src)).filter(Boolean);
+    (named.length ? named : films.slice(1, 4)).forEach((f, i) => {
       const t = document.createElement("button");
       t.type = "button";
       t.className = "svc-thumb";
@@ -59,11 +62,13 @@
       t.addEventListener("click", () => stageFilm(f, f.poster, `${label} decoration by Nik'sart Decoration`, label, true));
       thumbs.append(t);
     });
-    const all = document.createElement("a");
-    all.className = "svc-all";
-    all.href = "work.html#" + row.dataset.cats.split(",")[0];
-    all.innerHTML = `<span>See all ${films.length} films</span>`;
-    thumbs.append(all);
+    // the visitor's first message, ready to send: "Hi, I want birthday decoration"
+    const ask = document.createElement("div");
+    ask.className = "svc-ask";
+    const msg = `Hi Nik'sart Decoration, I want ${row.dataset.ask || label.toLowerCase()} decoration.`;
+    ask.innerHTML = `<a class="btn btn--primary" href="https://wa.me/917843090473?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener"></a><a class="link" href="work.html#${row.dataset.cats.split(",")[0]}">See all ${films.length} films</a>`;
+    ask.querySelector(".btn").textContent = `Ask about ${row.dataset.ask || label.toLowerCase()}`;
+    thumbs.append(ask);
 
     place(row);
     // the chosen film is brought on screen: under the row on a phone, beside the list when the list runs past the screen
