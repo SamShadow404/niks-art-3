@@ -1,0 +1,340 @@
+[
+ {
+  "slug": "wedding-decoration",
+  "label": "Wedding Decoration",
+  "videos": [
+   {
+    "src": "media/wedding-decoration/01.mp4",
+    "poster": "media/wedding-decoration/01.jpg"
+   }
+  ]
+ },
+ {
+  "slug": "birthday-decoration",
+  "label": "Birthday Decoration",
+  "videos": [
+   {
+    "src": "media/birthday-decoration/01.mp4",
+    "poster": "media/birthday-decoration/01.jpg"
+   },
+   {
+    "src": "media/birthday-decoration/02.mp4",
+    "poster": "media/birthday-decoration/02.jpg"
+   },
+   {
+    "src": "media/birthday-decoration/03.mp4",
+    "poster": "media/birthday-decoration/03.jpg"
+   },
+   {
+    "src": "media/birthday-decoration/04.mp4",
+    "poster": "media/birthday-decoration/04.jpg"
+   },
+   {
+    "src": "media/birthday-decoration/05.mp4",
+    "poster": "media/birthday-decoration/05.jpg"
+   },
+   {
+    "src": "media/birthday-decoration/06.mp4",
+    "poster": "media/birthday-decoration/06.jpg"
+   },
+   {
+    "src": "media/birthday-decoration/07.mp4",
+    "poster": "media/birthday-decoration/07.jpg"
+   },
+   {
+    "src": "media/birthday-decoration/08.mp4",
+    "poster": "media/birthday-decoration/08.jpg"
+   },
+   {
+    "src": "media/birthday-decoration/09.mp4",
+    "poster": "media/birthday-decoration/09.jpg"
+   },
+   {
+    "src": "media/birthday-decoration/10.mp4",
+    "poster": "media/birthday-decoration/10.jpg"
+   },
+   {
+    "src": "media/birthday-decoration/11.mp4",
+    "poster": "media/birthday-decoration/11.jpg"
+   },
+   {
+    "src": "media/birthday-decoration/12.mp4",
+    "poster": "media/birthday-decoration/12.jpg"
+   }
+  ]
+ },
+ {
+  "slug": "name-ceremony",
+  "label": "Name Ceremony",
+  "videos": [
+   {
+    "src": "media/name-ceremony/01.mp4",
+    "poster": "media/name-ceremony/01.jpg"
+   },
+   {
+    "src": "media/name-ceremony/02.mp4",
+    "poster": "media/name-ceremony/02.jpg"
+   },
+   {
+    "src": "media/name-ceremony/03.mp4",
+    "poster": "media/name-ceremony/03.jpg"
+   },
+   {
+    "src": "media/name-ceremony/04.mp4",
+    "poster": "media/name-ceremony/04.jpg"
+   }
+  ]
+ },
+ {
+  "slug": "javal-decoration",
+  "label": "Javal Decoration",
+  "videos": [
+   {
+    "src": "media/javal-decoration/01.mp4",
+    "poster": "media/javal-decoration/01.jpg"
+   },
+   {
+    "src": "media/javal-decoration/02.mp4",
+    "poster": "media/javal-decoration/02.jpg"
+   },
+   {
+    "src": "media/javal-decoration/03.mp4",
+    "poster": "media/javal-decoration/03.jpg"
+   }
+  ]
+ },
+ {
+  "slug": "couple-entry",
+  "label": "Couple Entry",
+  "videos": [
+   {
+    "src": "media/couple-entry/01.mp4",
+    "poster": "media/couple-entry/01.jpg"
+   },
+   {
+    "src": "media/couple-entry/02.mp4",
+    "poster": "media/couple-entry/02.jpg"
+   },
+   {
+    "src": "media/couple-entry/03.mp4",
+    "poster": "media/couple-entry/03.jpg"
+   },
+   {
+    "src": "media/couple-entry/04.mp4",
+    "poster": "media/couple-entry/04.jpg"
+   },
+   {
+    "src": "media/couple-entry/05.mp4",
+    "poster": "media/couple-entry/05.jpg"
+   },
+   {
+    "src": "media/couple-entry/06.mp4",
+    "poster": "media/couple-entry/06.jpg"
+   },
+   {
+    "src": "media/couple-entry/07.mp4",
+    "poster": "media/couple-entry/07.jpg"
+   },
+   {
+    "src": "media/couple-entry/08.mp4",
+    "poster": "media/couple-entry/08.jpg"
+   },
+   {
+    "src": "media/couple-entry/09.mp4",
+    "poster": "media/couple-entry/09.jpg"
+   },
+   {
+    "src": "media/couple-entry/10.mp4",
+    "poster": "media/couple-entry/10.jpg"
+   }
+  ]
+ },
+ {
+  "slug": "baby-welcome",
+  "label": "Baby Welcome",
+  "videos": [
+   {
+    "src": "media/baby-welcome/01.mp4",
+    "poster": "media/baby-welcome/01.jpg"
+   },
+   {
+    "src": "media/baby-welcome/02.mp4",
+    "poster": "media/baby-welcome/02.jpg"
+   },
+   {
+    "src": "media/baby-welcome/03.mp4",
+    "poster": "media/baby-welcome/03.jpg"
+   },
+   {
+    "src": "media/baby-welcome/04.mp4",
+    "poster": "media/baby-welcome/04.jpg"
+   },
+   {
+    "src": "media/baby-welcome/05.mp4",
+    "poster": "media/baby-welcome/05.jpg"
+   },
+   {
+    "src": "media/baby-welcome/06.mp4",
+    "poster": "media/baby-welcome/06.jpg"
+   },
+   {
+    "src": "media/baby-welcome/07.mp4",
+    "poster": "media/baby-welcome/07.jpg"
+   }
+  ]
+ },
+ {
+  "slug": "baby-shower",
+  "label": "Baby Shower",
+  "videos": [
+   {
+    "src": "media/baby-shower/01.mp4",
+    "poster": "media/baby-shower/01.jpg"
+   },
+   {
+    "src": "media/baby-shower/02.mp4",
+    "poster": "media/baby-shower/02.jpg"
+   },
+   {
+    "src": "media/baby-shower/03.mp4",
+    "poster": "media/baby-shower/03.jpg"
+   },
+   {
+    "src": "media/baby-shower/04.mp4",
+    "poster": "media/baby-shower/04.jpg"
+   },
+   {
+    "src": "media/baby-shower/05.mp4",
+    "poster": "media/baby-shower/05.jpg"
+   },
+   {
+    "src": "media/baby-shower/06.mp4",
+    "poster": "media/baby-shower/06.jpg"
+   },
+   {
+    "src": "media/baby-shower/07.mp4",
+    "poster": "media/baby-shower/07.jpg"
+   }
+  ]
+ },
+ {
+  "slug": "haldi-decoration",
+  "label": "Haldi Decoration",
+  "videos": [
+   {
+    "src": "media/haldi-decoration/01.mp4",
+    "poster": "media/haldi-decoration/01.jpg"
+   },
+   {
+    "src": "media/haldi-decoration/02.mp4",
+    "poster": "media/haldi-decoration/02.jpg"
+   }
+  ]
+ },
+ {
+  "slug": "mehandi-decoration",
+  "label": "Mehandi Decoration",
+  "videos": [
+   {
+    "src": "media/mehandi-decoration/01.mp4",
+    "poster": "media/mehandi-decoration/01.jpg"
+   },
+   {
+    "src": "media/mehandi-decoration/02.mp4",
+    "poster": "media/mehandi-decoration/02.jpg"
+   },
+   {
+    "src": "media/mehandi-decoration/03.mp4",
+    "poster": "media/mehandi-decoration/03.jpg"
+   },
+   {
+    "src": "media/mehandi-decoration/04.mp4",
+    "poster": "media/mehandi-decoration/04.jpg"
+   },
+   {
+    "src": "media/mehandi-decoration/05.mp4",
+    "poster": "media/mehandi-decoration/05.jpg"
+   },
+   {
+    "src": "media/mehandi-decoration/06.mp4",
+    "poster": "media/mehandi-decoration/06.jpg"
+   },
+   {
+    "src": "media/mehandi-decoration/07.mp4",
+    "poster": "media/mehandi-decoration/07.jpg"
+   },
+   {
+    "src": "media/mehandi-decoration/08.mp4",
+    "poster": "media/mehandi-decoration/08.jpg"
+   },
+   {
+    "src": "media/mehandi-decoration/09.mp4",
+    "poster": "media/mehandi-decoration/09.jpg"
+   },
+   {
+    "src": "media/mehandi-decoration/10.mp4",
+    "poster": "media/mehandi-decoration/10.jpg"
+   }
+  ]
+ },
+ {
+  "slug": "anniversary",
+  "label": "Anniversary",
+  "videos": [
+   {
+    "src": "media/anniversary/01.mp4",
+    "poster": "media/anniversary/01.jpg"
+   },
+   {
+    "src": "media/anniversary/02.mp4",
+    "poster": "media/anniversary/02.jpg"
+   },
+   {
+    "src": "media/anniversary/03.mp4",
+    "poster": "media/anniversary/03.jpg"
+   }
+  ]
+ },
+ {
+  "slug": "car-decoration",
+  "label": "Car Decoration",
+  "videos": [
+   {
+    "src": "media/car-decoration/01.mp4",
+    "poster": "media/car-decoration/01.jpg"
+   },
+   {
+    "src": "media/car-decoration/02.mp4",
+    "poster": "media/car-decoration/02.jpg"
+   },
+   {
+    "src": "media/car-decoration/03.mp4",
+    "poster": "media/car-decoration/03.jpg"
+   },
+   {
+    "src": "media/car-decoration/04.mp4",
+    "poster": "media/car-decoration/04.jpg"
+   },
+   {
+    "src": "media/car-decoration/05.mp4",
+    "poster": "media/car-decoration/05.jpg"
+   },
+   {
+    "src": "media/car-decoration/06.mp4",
+    "poster": "media/car-decoration/06.jpg"
+   },
+   {
+    "src": "media/car-decoration/07.mp4",
+    "poster": "media/car-decoration/07.jpg"
+   },
+   {
+    "src": "media/car-decoration/08.mp4",
+    "poster": "media/car-decoration/08.jpg"
+   },
+   {
+    "src": "media/car-decoration/09.mp4",
+    "poster": "media/car-decoration/09.jpg"
+   }
+  ]
+ }
+]
